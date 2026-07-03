@@ -2,7 +2,7 @@
 
 *Health AI, built to be trusted.*
 
-I build and validate AI for health, and I borrow heavily from how living systems already solve the same problems. Physician by training (Mayo MD, biomimicry MS); most of my time now goes to agents, clinical ML tooling, and evaluation: the unglamorous work that decides whether any of this is safe to act on.
+I build and validate AI for health, and I borrow heavily from how living systems already solve the same problems. Physician turned builder (Mayo MD, biomimicry MS); most of my time now goes to agents, clinical ML tooling, and evaluation: the unglamorous work that decides whether any of this is safe to act on.
 
 ### What I'm building
 
