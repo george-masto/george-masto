@@ -1,4 +1,4 @@
-## George Mastorakos
+## George M. Mastorakos, MD
 
 *Health AI, built to be trusted.*
 
