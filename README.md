@@ -15,6 +15,6 @@ I also advise **[EpiFocus](https://www.epifocus.org/)** (seizure prediction from
 
 ### Find me
 
-[Website](https://georgemasto.com) · [Writings](https://georgemasto.com/writings.html) · [Talks](https://georgemasto.com/talks.html) · [Projects](https://georgemasto.com/portfolio.html) · [LinkedIn](https://www.linkedin.com/in/georgemastorakos/) · [X](https://x.com/georgemasto) · [Scholar](https://scholar.google.com/citations?user=WQnD6IUAAAAJ)
+[Website](https://georgemasto.com) · [Writings](https://georgemasto.com/writings.html) · [Talks](https://georgemasto.com/talks.html) · [Projects](https://georgemasto.com/portfolio.html) · [X](https://x.com/georgemasto) · [Scholar](https://scholar.google.com/citations?user=WQnD6IUAAAAJ)
 
 Building or validating health AI and want to compare notes? [Grab a slot.](https://calendar.app.google/RYd9UZwuiuovLses6) Based in Arizona. 🌵
